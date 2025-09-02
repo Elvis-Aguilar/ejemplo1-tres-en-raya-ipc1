@@ -1,0 +1,2 @@
+Resultado: ; ;Empate
+Resultado: Pedro;O;Ganó

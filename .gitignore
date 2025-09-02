@@ -1,0 +1,6 @@
+# ignarar carpeta tarjet
+tarjeta/
+/target/
+
+# ignorar .class
+*.class
