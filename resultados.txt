@@ -1,2 +1,13 @@
 Resultado: ; ;Empate
 Resultado: Pedro;O;Ganó
+Resultado: Juan;O;Ganó
+Resultado: Juan;O;Ganó
+Resultado: Elvis;X;Ganó
+Resultado: Elvis;X;Ganó
+Resultado: Elvis;X;Ganó
+Resultado: Elvis;X;Ganó
+Resultado: Elvis;X;Ganó
+Resultado: ---No---; ---No---;Empate
+Resultado: Juan1;O;Ganó
+Resultado: Elvis;X;Ganó
+Resultado: jaun;O;Ganó

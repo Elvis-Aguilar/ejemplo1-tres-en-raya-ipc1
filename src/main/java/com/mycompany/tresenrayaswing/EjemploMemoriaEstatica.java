@@ -11,7 +11,7 @@ public class EjemploMemoriaEstatica {
     private static String nombre = "Elvis";
     //PI
     
-    
+  
     
     // Setter
     public static void cambiarNombre(String nuevoNombre) {

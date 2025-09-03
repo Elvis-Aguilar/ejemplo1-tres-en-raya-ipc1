@@ -13,7 +13,7 @@ public class Inicio extends javax.swing.JFrame {
 
     private RegistroSingleton registro;
 
-    public Inicio() {
+    public Inicio(String titulo) {
         initComponents();
         this.jPanelContendor.setLayout(new GridBagLayout());
     }
@@ -149,17 +149,7 @@ public class Inicio extends javax.swing.JFrame {
 
     private void jButtonIngresarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonIngresarActionPerformed
 
-//        if (this.NickName1.getText().isEmpty()) { // si esta vacio, longitud 0
-//            JOptionPane.showMessageDialog(this, "Ingrese el Nickname del jugador 1");
-//        }
-//
-//        if (this.NickName1.getText().isBlank()) { // valida espacio o tabs --> mas recomendado
-//            JOptionPane.showMessageDialog(this, "nickname no puede ser solo espacios");
-//        }
-//
-//        if (this.Nickname2.getText().isBlank()) { // valida espacio o tabs --> mas recomendado
-//            JOptionPane.showMessageDialog(this, "Ingrese el Nickname del jugador 2");
-//        }
+
         // mas validaciones
         String nick1 = this.NickName1.getText();
         String nick2 = this.Nickname2.getText();

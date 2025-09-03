@@ -12,6 +12,7 @@ import java.awt.*;
 
 public class PanelJuego extends JPanel {
 
+    // tarea dimacio, recibir tamanio
     private CasillaButton[][] botones = new CasillaButton[3][3];
     private String[][] tablero = new String[3][3];
     private int turno = 0;
@@ -38,10 +39,10 @@ public class PanelJuego extends JPanel {
 
         // Panel central - tablero
         JPanel panelTablero = new JPanel(new GridLayout(3, 3));
-        for (int i = 0; i < 3; i++) {
-            for (int j = 0; j < 3; j++) {
-                tablero[i][j] = "";
-                botones[i][j] = new CasillaButton(i, j);
+        for (int i = 0; i < 3; i++) {//2
+            for (int j = 0; j < 3; j++) { // 2, 2
+                tablero[i][j] = ""; // 1,0
+                botones[i][j] = new CasillaButton(i, j);//01
                 botones[i][j].addActionListener(e -> jugar((CasillaButton) e.getSource()));
                 panelTablero.add(botones[i][j]);
             }
@@ -57,6 +58,7 @@ public class PanelJuego extends JPanel {
         add(panelEstado, BorderLayout.SOUTH);
     }
 
+    // 
     private void jugar(CasillaButton btn) {
         int fila = btn.getFila();
         int col = btn.getColumna();
@@ -81,6 +83,8 @@ public class PanelJuego extends JPanel {
                 turno = (turno + 1) % 2;
                 lblTurno.setText("Turno de: " + (turno == 0 ? j1.getNickName() : j2.getNickName()));
             }
+        }else{
+            //jome.
         }
     }
 
@@ -91,6 +95,7 @@ public class PanelJuego extends JPanel {
 
     private boolean hayGanador() {
         for (int i = 0; i < 3; i++) {
+            // combinancions esticos
             if (!tablero[i][0].equals("") && tablero[i][0].equals(tablero[i][1]) && tablero[i][1].equals(tablero[i][2])) {
                 return true;
             }

@@ -16,10 +16,11 @@ public class GestorResultados {
     private static final String FILE_NAME = "resultados.txt";
 
     public static void guardarResultado(Jugador jugador, String resultado) {
-        try (FileWriter fw = new FileWriter(FILE_NAME, true);
+        try (FileWriter fw = new FileWriter(FILE_NAME, true); // try con recursos
              BufferedWriter bw = new BufferedWriter(fw)) {
             bw.write("Resultado: " + jugador.getNickName() + ";" + jugador.getFigura() + ";" + resultado + "\n");
         } catch (IOException e) {
+            // jpane.mesa 'no se pudo leer archio'
             e.printStackTrace();
         }
     }
@@ -42,7 +43,7 @@ public class GestorResultados {
 
         try (BufferedReader br = new BufferedReader(new FileReader(archivo))) {
             String linea;
-            while ((linea = br.readLine()) != null) {
+            while ((linea = br.readLine()) != null) { // ulima
                 // ejemplo en archivo: 
                 if (linea.startsWith("Resultado:")) {
                     // separar datos

@@ -5,14 +5,13 @@ package com.mycompany.tresenrayaswing.backend;
  *
  * @author elvis
  */
-
-
 public class RegistroSingleton {
+    
     private static RegistroSingleton instancia;
-
     private Jugador jugador1;
     private Jugador jugador2;
 
+    // consutructo privado
     private RegistroSingleton() {
     }
 

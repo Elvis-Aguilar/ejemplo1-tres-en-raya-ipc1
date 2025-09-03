@@ -20,6 +20,7 @@ public class Jugador {
         this.figura = figura;
     }
     
+    // funcion de incrmentar moviento
     public void incrementarMovimientos() { 
         this.movimientos++; 
     }

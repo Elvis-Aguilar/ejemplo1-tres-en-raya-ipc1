@@ -14,7 +14,7 @@ import javax.swing.SwingUtilities;
 public class TresEnRayaSwing {
 
     public static void main(String[] args) {
-       Inicio inicioFrame = new Inicio();
+       Inicio inicioFrame = new Inicio("hola");
        inicioFrame.setVisible(true);
        
 //       SwingUtilities.invokeLater(() -> {

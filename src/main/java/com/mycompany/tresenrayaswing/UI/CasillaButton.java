@@ -12,6 +12,8 @@ import javax.swing.*;
 import java.awt.*;
 
 public class CasillaButton extends JButton {
+    
+    //
     private int fila;
     private int columna;
 
