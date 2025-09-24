@@ -11,20 +11,62 @@ package com.mycompany.tresenrayaswing.UI;
 import javax.swing.*;
 import java.awt.*;
 
-public class CasillaButton extends JButton {
-    
-    //
+public class CasillaButton extends JButton implements Runnable {
+
     private int fila;
     private int columna;
+    private String valorOculto;
+    private boolean descubierta = false;
+    private CasillaButton pareja;
+    private boolean inicio = false;
 
-    public CasillaButton(int fila, int columna) {
+    @Override
+    public void run() {
+        try {
+            if (inicio) {
+                // Animación inicial
+                Thread.sleep(1500);
+                SwingUtilities.invokeLater(this::ocultar);
+                inicio = false;
+            } else {
+                // Caso de error (par de cartas distintas)
+                Thread.sleep(2000);
+                SwingUtilities.invokeLater(() -> {
+                    if (pareja != null) {
+                        this.ocultar();
+                        pareja.ocultar();
+                        this.pareja = null;
+                    }
+                });
+            }
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+    }
+
+    public CasillaButton(int fila, int columna, String valor) {
         super("");
         this.fila = fila;
         this.columna = columna;
-        setFont(new Font("Arial", Font.BOLD, 50));
+        this.valorOculto = valor;
+        setFont(new Font("Arial", Font.BOLD, 24));
         setFocusPainted(false);
     }
 
-    public int getFila() { return fila; }
-    public int getColumna() { return columna; }
+    public String getValorOculto() { return valorOculto; }
+
+    public void setPareja(CasillaButton otra) { this.pareja = otra; }
+
+    public void mostrar() {
+        if (!descubierta) setText(valorOculto);
+    }
+
+    public void ocultar() {
+        if (!descubierta) setText("");
+    }
+
+    public void fijar() { descubierta = true; }
+
+    public void marcarComoInicio() { inicio = true; }
+
 }

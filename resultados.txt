@@ -11,3 +11,6 @@ Resultado: ---No---; ---No---;Empate
 Resultado: Juan1;O;Ganó
 Resultado: Elvis;X;Ganó
 Resultado: jaun;O;Ganó
+Resultado: fadsfadsf;O;Ganó
+Resultado: fadfadsf;X;Ganó
+Resultado: fadfadsf;X;Ganó
